@@ -1,0 +1,13 @@
+{
+  "name": "HydroReminder",
+  "short_name": "WaterApp",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e1f5fe",
+  "theme_color": "#26a69a",
+  "icons": [{
+    "src": "icon.png",
+    "type": "image/png",
+    "sizes": "192x192"
+  }]
+}
